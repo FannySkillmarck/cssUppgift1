@@ -1,0 +1,260 @@
+/* ---------- Grundvärden ---------- */
+:root {
+  --navy: #14213D;
+  --teal: #2F6F73;
+  --gul: #E8B931;
+  --bakgrund: #EEF2F5;
+  --vit: #FFFFFF;
+  --text: #1E2430;
+  --linje: #C9D3DC;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bakgrund);
+}
+
+h1, h2, h3, .logo, nav, label, button {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 1rem; color: var(--navy); }
+h2 { font-size: 1.5rem; margin: 0 0 1rem; color: var(--navy); }
+h3 { font-size: 1.15rem; margin: 1.25rem 0 0.4rem; color: var(--teal); }
+
+a { color: var(--teal); }
+a:hover { color: var(--navy); }
+
+:focus-visible {
+  outline: 3px solid var(--gul);
+  outline-offset: 2px;
+}
+
+/* ---------- Header och meny ---------- */
+.site-header {
+  background: var(--navy);
+  color: var(--vit);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.nav-list a {
+  color: var(--vit);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-list a:hover {
+  border-bottom-color: var(--gul);
+  color: var(--vit);
+}
+
+/* ---------- Layout: main + aside ---------- */
+.layout {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr; /* mobil: allt i en kolumn */
+}
+
+main, aside {
+  background: var(--vit);
+  padding: 1.25rem;
+  border: 1px solid var(--linje);
+  border-radius: 6px;
+}
+
+aside {
+  border-top: 6px solid var(--gul);
+}
+
+aside ul { padding-left: 1.2rem; margin: 0; }
+address { font-style: normal; }
+
+main section + section {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--linje);
+}
+
+/* ---------- Intro och bild ---------- */
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.portrait {
+  width: 100%;
+  max-width: 12rem;
+  height: auto;
+  border-radius: 50%;
+  border: 4px solid var(--gul);
+}
+
+/* ---------- Projekt ---------- */
+.project {
+  border-left: 4px solid var(--teal);
+  padding-left: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.project h3 { margin-top: 0; }
+.project p { margin: 0; }
+
+/* ---------- Formulär ---------- */
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr; /* etikett till vänster, fält till höger */
+  gap: 0.3rem 1rem;
+  align-items: center;
+}
+
+/* Etiketten hamnar överst vid det stora textfältet */
+.field:has(textarea) {
+  align-items: start;
+}
+
+.field:has(textarea) label {
+  padding-top: 0.6rem;
+}
+
+label { font-weight: bold; }
+
+input[type="text"],
+input[type="email"],
+input[type="url"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font: inherit;
+  border: 1px solid var(--linje);
+  border-radius: 4px;
+  background: var(--vit);
+}
+
+textarea { resize: vertical; }
+
+.field-check {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 0.6rem;
+}
+
+.field-check label {
+  font-weight: normal;
+  font-family: Georgia, serif;
+}
+
+.field-check input {
+  margin-top: 0.4rem;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+button {
+  justify-self: start;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--navy);
+  background: var(--gul);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover { background: var(--navy); color: var(--vit); }
+
+/* ---------- Sidfot ---------- */
+.site-footer {
+  background: var(--navy);
+  color: var(--vit);
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin-top: 1rem;
+}
+
+.site-footer p { margin: 0; }
+
+/* ---------- Tablet (från 600px) ---------- */
+@media (min-width: 600px) {
+  h1 { font-size: 2.3rem; }
+
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+  }
+
+  .layout { padding: 1.5rem; }
+  main, aside { padding: 2rem; }
+
+  .intro {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .portrait { flex-shrink: 0; max-width: 11rem; }
+
+  /* Bredare etikettkolumn, knappen linjerar med fälten */
+  .field { grid-template-columns: 9rem 1fr; }
+  .field-check { grid-template-columns: auto 1fr; }
+  .contact-form button { margin-left: 10rem; }
+}
+
+/* ---------- Desktop (från 960px) ---------- */
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: 2fr 1fr; /* main bredare än aside */
+    align-items: start;
+  }
+
+  aside {
+    position: sticky;
+    top: 1rem;
+  }
+}
+
+/* Respektera användare som vill ha mindre rörelse */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
