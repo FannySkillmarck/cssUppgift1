@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fang – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <p class="logo">Fang</p>
+    <nav aria-label="Huvudmeny">
+      <ul class="nav-list">
+        <li><a href="#om-mig">Om mig</a></li>
+        <li><a href="#projekt">Projekt</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="layout">
+
+    <main>
+      <section class="intro" id="om-mig">
+        <img
+          src="profil.jpg"
+          alt="Svartvitt porträtt av Fang, leende i mörk kavaj och randig skjorta"
+          width="500"
+          height="500"
+          class="portrait">
+        <div>
+          <h1>Hej, jag heter Fang och bygger webbsidor</h1>
+          <p>
+            Jag studerar webbutveckling och älskar att göra sidor som är
+            enkla att läsa och funkar lika bra på mobilen som på en stor skärm.
+            Just nu fördjupar jag mig i CSS, och här samlar jag det jag har
+            gjort hittills.
+          </p>
+        </div>
+      </section>
+
+      <section id="projekt">
+        <h2>Mina projekt</h2>
+
+        <article class="project">
+          <h3>Receptsamlingen</h3>
+          <p>
+            En enkel sida med favoritrecept. Här övade jag på typografi,
+            listor och en layout som fungerar i både stående och liggande läge.
+          </p>
+        </article>
+
+        <article class="project">
+          <h3>Väderkortet</h3>
+          <p>
+            Ett kort som visar veckans väder. Jag lärde mig använda Flexbox
+            och att låta korten radbrytas när skärmen blir smalare.
+          </p>
+        </article>
+
+        <article class="project">
+          <h3>Fotogalleriet</h3>
+          <p>
+            Ett bildgalleri byggt med CSS Grid. Antalet kolumner ändras
+            automatiskt beroende på skärmens bredd med hjälp av media queries.
+          </p>
+        </article>
+      </section>
+
+      <section id="kontakt">
+        <h2>Kontakta mig</h2>
+        <p>Fyll i formuläret så återkommer jag så snart jag kan.</p>
+
+        <form action="#" method="post" class="contact-form">
+          <div class="field">
+            <label for="namn">Namn</label>
+            <input type="text" id="namn" name="namn" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="epost">E-post</label>
+            <input type="email" id="epost" name="epost" autocomplete="email" required>
+          </div>
+
+          <div class="field">
+            <label for="webbplats">Webbplats</label>
+            <input type="url" id="webbplats" name="webbplats" placeholder="https://">
+          </div>
+
+          <div class="field">
+            <label for="telefon">Telefonnummer</label>
+            <input type="tel" id="telefon" name="telefon" autocomplete="tel">
+          </div>
+
+          <div class="field">
+            <label for="amne">Vad gäller det?</label>
+            <select id="amne" name="amne">
+              <option value="">Välj ett alternativ</option>
+              <option value="jobb">Jobbförfrågan</option>
+              <option value="projekt">Samarbete</option>
+              <option value="fraga">Fråga om ett projekt</option>
+              <option value="annat">Annat</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="meddelande">Meddelande</label>
+            <textarea id="meddelande" name="meddelande" rows="6"></textarea>
+          </div>
+
+          <div class="field field-check">
+            <input type="checkbox" id="samtycke" name="samtycke">
+            <label for="samtycke">Jag godkänner att mina uppgifter används för att svara på mitt meddelande</label>
+          </div>
+
+          <button type="submit">Skicka meddelande</button>
+        </form>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Snabbfakta</h2>
+
+      <h3>Verktyg</h3>
+      <ul>
+        <li>HTML och CSS</li>
+        <li>Git och GitHub</li>
+        <li>VS Code</li>
+      </ul>
+
+      <h3>Kontaktuppgifter</h3>
+      <address>
+        Fang<br>
+        <a href="mailto:fang@example.com">fang@example.com</a><br>
+        <a href="tel:+46701234567">070-123 45 67</a><br>
+        Exempelgatan 1, 123 45 Stockholm
+      </address>
+
+      <h3>Läs mer</h3>
+      <p>
+        Bra att veta om CSS:
+        <a href="https://developer.mozilla.org/sv/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.
+      </p>
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Fang. Skapad som kursuppgift i CSS.</p>
+  </footer>
+
+</body>
+</html>
