@@ -1,5 +1,6 @@
 # cssUppgift1
 Uppgift 1 i css kurs.
+
 Tillgänlighetsåtgärder:
 Sidan har lang="sv", korrekt rubrikordning (h1, h2, h3) och landmärken (header, nav, main, aside, footer).
 Bilden har alt-text, och varje formulärfält har en kopplad <label>.
