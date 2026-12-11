@@ -8,6 +8,8 @@
 </head>
 <body>
 
+  <a class="skip-link" href="#innehall">Hoppa till huvudinnehållet</a>
+
   <header class="site-header">
     <p class="logo">Fang</p>
     <nav aria-label="Huvudmeny">
@@ -21,8 +23,8 @@
 
   <div class="layout">
 
-    <main>
-      <section class="intro" id="om-mig">
+    <main id="innehall">
+      <section class="intro" id="om-mig" aria-labelledby="rubrik-om-mig">
         <img
           src="profil.jpg"
           alt="Svartvitt porträtt av Fang, leende i mörk kavaj och randig skjorta"
@@ -30,7 +32,7 @@
           height="500"
           class="portrait">
         <div>
-          <h1>Hej, jag heter Fang och bygger webbsidor</h1>
+          <h1 id="rubrik-om-mig">Hej, jag heter Fang och bygger webbsidor</h1>
           <p>
             Jag studerar webbutveckling och älskar att göra sidor som är
             enkla att läsa och funkar lika bra på mobilen som på en stor skärm.
@@ -40,8 +42,8 @@
         </div>
       </section>
 
-      <section id="projekt">
-        <h2>Mina projekt</h2>
+      <section id="projekt" aria-labelledby="rubrik-projekt">
+        <h2 id="rubrik-projekt">Mina projekt</h2>
 
         <article class="project">
           <h3>Receptsamlingen</h3>
@@ -68,24 +70,24 @@
         </article>
       </section>
 
-      <section id="kontakt">
-        <h2>Kontakta mig</h2>
-        <p>Fyll i formuläret så återkommer jag så snart jag kan.</p>
+      <section id="kontakt" aria-labelledby="rubrik-kontakt">
+        <h2 id="rubrik-kontakt">Kontakta mig</h2>
+        <p>Fyll i formuläret så återkommer jag så snart jag kan. Fält markerade med <span aria-hidden="true">*</span><span class="visually-hidden">stjärna</span> är obligatoriska.</p>
 
         <form action="#" method="post" class="contact-form">
           <div class="field">
-            <label for="namn">Namn</label>
+            <label for="namn">Namn <span aria-hidden="true">*</span></label>
             <input type="text" id="namn" name="namn" autocomplete="name" required>
           </div>
 
           <div class="field">
-            <label for="epost">E-post</label>
+            <label for="epost">E-post <span aria-hidden="true">*</span></label>
             <input type="email" id="epost" name="epost" autocomplete="email" required>
           </div>
 
           <div class="field">
             <label for="webbplats">Webbplats</label>
-            <input type="url" id="webbplats" name="webbplats" placeholder="https://">
+            <input type="url" id="webbplats" name="webbplats" placeholder="https://" autocomplete="url">
           </div>
 
           <div class="field">
@@ -119,8 +121,8 @@
       </section>
     </main>
 
-    <aside>
-      <h2>Snabbfakta</h2>
+    <aside aria-labelledby="rubrik-snabbfakta">
+      <h2 id="rubrik-snabbfakta">Snabbfakta</h2>
 
       <h3>Verktyg</h3>
       <ul>
@@ -140,7 +142,7 @@
       <h3>Läs mer</h3>
       <p>
         Bra att veta om CSS:
-        <a href="https://developer.mozilla.org/sv/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.
+        <a href="https://developer.mozilla.org/sv/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN Web Docs<span class="visually-hidden"> (öppnas i ny flik)</span></a>.
       </p>
     </aside>
 
