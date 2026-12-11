@@ -1,5 +1,6 @@
 # cssUppgift1
 Uppgift 1 i css kurs.
+Sidan ska fungera på både mobil, tablet och desktop.
 
 Tillgänlighetsåtgärder:
 
